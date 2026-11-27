@@ -204,6 +204,15 @@ Click the image to go to the MOSFET datasheet page.
 - The principle behind this current sensing involves using an ADC to measure the voltage drop across a shunt resistor. 
 - The current value can then be calculated by dividing this voltage by the resistance of the shunt resistor.
 
+<a href="https://www.ti.com/lit/ds/symlink/tlv9004.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1795791335945&ref_url=https%253A%252F%252Fwww.devicemart.co.kr%252F" target="_blank">
+<img width="626" height="750" alt="image" src="https://github.com/user-attachments/assets/92f386ca-eeee-4978-a5c7-58b6312533da" />
+</a> <br>
+Click the image to go to the OP-AMP datasheet page.
+
+- Since the voltage obtained across a shunt resistor is very small—on the order of a few millivolts (mV)—it is amplified using an operational amplifier (op-amp) before being fed into the MCU.
+- Furthermore, because the measured voltage is an alternating current (AC) signal, a 1.65V direct current (DC) bias voltage is applied to the op-amp, allowing for the measurement of the waveform even in its negative region.
+- This circuit employs a negative feedback configuration to achieve linear amplification.
+
 ## 6. Firmware
 
 ### 6.1 Inverter drive test using open-loop control
