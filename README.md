@@ -1,3 +1,4 @@
+
 <img width="2252" height="1833" alt="Image" src="https://github.com/user-attachments/assets/742f8af0-085f-4f3b-8b7b-b464cdb11802" />
 
 # QDD-ACTUATOR_&_FOC-Controller_Field-Oriented-Control
@@ -226,11 +227,27 @@ Click the image to go to the OP-AMP datasheet page.
 
 ## 6. Operational Demonstration
 
-### 6.1 Inverter drive test using open-loop control
+### 6.1 Inverter drive Test
 **<br>- open-loop driving test**
 <br><img width="726" height="420" alt="image" src="https://github.com/user-attachments/assets/ab185477-02c0-4f2b-857f-2393b00e2597" />
-<br>[Demo Video 1](https://www.instagram.com/reel/DcEIivGPptX/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
+<br>[Demo Video](https://www.instagram.com/reel/DcEIivGPptX/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
 
+### 6.2 Comprehensive Test
+**<br>- driving test1**
+<br><img width="468" height="524" alt="image" src="https://github.com/user-attachments/assets/b842169d-1612-4cc7-a264-ec3673d45f6d" />
+<br>https://github.com/user-attachments/assets/65b8b13d-70f6-4089-b2fc-47d6ebc0f29c
+
+**<br>- driving test2**
+<br><img width="450" height="480" alt="image" src="https://github.com/user-attachments/assets/b258b995-b6ea-4113-ac48-edab106f3e04" />
+<br>[Demo Video](https://www.instagram.com/reel/DbaSwAFv1PV/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
+
+**<br>- Torque test**
+<br><img width="574" height="259" alt="image" src="https://github.com/user-attachments/assets/f18d9ae4-338f-4926-a201-eb6c3ae62905" />
+<br>https://github.com/user-attachments/assets/972e989a-3d04-4706-8fbf-9ad7e8b63d3f
+
+**<br>- PD-GAIN-TUNING**
+<br><img width="564" height="261" alt="image" src="https://github.com/user-attachments/assets/f04afb70-47dd-46c0-891d-d7472fd7bc1a" />
+<br>[Demo Video](https://www.instagram.com/reel/DbaWufaP2nz/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
 
 ## 7. License
 
