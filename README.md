@@ -142,6 +142,15 @@ Clicking the image will take you to the Rozum Robotics source page. <br>
 
 ## 5. Hardware
 
+**- 3D_MODEL**
+<br><img width="425" height="326" alt="KakaoTalk_20261128_000621950_02" src="https://github.com/user-attachments/assets/f98bdc8f-cb30-4636-8a32-c582cb41824c" />
+<br><img width="530" height="384" alt="KakaoTalk_20261128_000621950_03" src="https://github.com/user-attachments/assets/b121952d-36bd-4520-bb18-436192ccdae5" />
+<br>**- Artwork**
+<br><img width="536" height="612" alt="image" src="https://github.com/user-attachments/assets/690d5890-9f89-43bd-af75-63dfe2921e99" />
+<br>**- preview**
+<br><img width="512" height="565" alt="KakaoTalk_20261128_000621950" src="https://github.com/user-attachments/assets/db9d11af-588e-4e3f-b41c-4ae67ed237fb" />
+<br><img width="449" height="500" alt="KakaoTalk_20261128_000621950_01" src="https://github.com/user-attachments/assets/b8ebfae2-d8c7-469b-8d45-44d741dae0c7" />
+
 ### 5.1 NTC
 <a href="https://www.vishay.com/docs/29056/ntcs0603e3t.pdf" target="_blank">
 <img width="492" height="451" alt="image" src="https://github.com/user-attachments/assets/e13f6807-bf3d-42c2-9a2f-95aa09a841d8" />
