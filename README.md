@@ -130,11 +130,33 @@ Clicking the image will take you to the Rozum Robotics source page. <br>
   - E = Eccentricity
 
 ### 4.7 RS485 communication
+- The RS485 communication method uses differential signals across two wires to distinguish between HIGH and LOW states.
+
+- This method was chosen because it supports long-distance communication; furthermore, its differential signaling architecture ensures reliable signal recognition even in the presence of noise or voltage drops.
+
+<br>**- RS485 Communication Architecture**
+<br><img width="880" height="202" alt="image" src="https://github.com/user-attachments/assets/ee9dd58c-f5ba-4824-82f6-ed0ffd227f41" />
+
+**- RS485 Circuit**
+<br><img width="778" height="416" alt="image" src="https://github.com/user-attachments/assets/42d5b0d1-965d-4b1b-87c0-9e46b7b54409" />
 
 ## 5. Hardware
 
 ### 5.1 NTC
+<a href="https://www.vishay.com/docs/29056/ntcs0603e3t.pdf" target="_blank">
+<img width="492" height="451" alt="image" src="https://github.com/user-attachments/assets/e13f6807-bf3d-42c2-9a2f-95aa09a841d8" />
+</a> <br>
+Click the image to go to the NTC Thermistors datasheet page.
+
+<br>- A voltage divider circuit was constructed using a fixed resistor and a variable resistor.
+
+<br>- As the value of the variable resistor changes, the voltage of the "MOSFET_NTC" signal also changes; the MCU samples this voltage via an ADC to measure the current temperature of the inverter circuit.
+
+<br>- This information is then used to determine whether an overload condition exists, ensuring the system remains protected.
+
 ### 5.2 EEPROM
+
+
 ### 5.3 ROTOR ENCODER
 ### 5.4 OUTPUT ENCODER
 ### 5.5 RS485 COMMUNICATION
