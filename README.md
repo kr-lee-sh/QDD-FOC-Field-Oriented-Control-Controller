@@ -148,19 +148,34 @@ Clicking the image will take you to the Rozum Robotics source page. <br>
 </a> <br>
 Click the image to go to the NTC Thermistors datasheet page.
 
-<br>- A voltage divider circuit was constructed using a fixed resistor and a variable resistor.
-
-<br>- As the value of the variable resistor changes, the voltage of the "MOSFET_NTC" signal also changes; the MCU samples this voltage via an ADC to measure the current temperature of the inverter circuit.
-
-<br>- This information is then used to determine whether an overload condition exists, ensuring the system remains protected.
+- A voltage divider circuit was constructed using a fixed resistor and a variable resistor.
+- As the value of the variable resistor changes, the voltage of the "MOSFET_NTC" signal also changes; the MCU samples this voltage via an ADC to measure the current temperature of the inverter circuit.
+- This information is then used to determine whether an overload condition exists, ensuring the system remains protected.
 
 ### 5.2 EEPROM
+<a href="https://ww1.microchip.com/downloads/en/DeviceDoc/25AA256-25LC256-256K-SPI-Bus-Serial-EEPROM-20001822H.pdf" target="_blank">
+<img width="718" height="460" alt="image" src="https://github.com/user-attachments/assets/3f298a5f-1154-48ea-b0a0-626ad7e13079" />
+</a> <br>
+Click the image to go to the EEPROM datasheet page.
 
+- This is an EEPROM component that communicates via SPI.
+- It is used to semi-permanently store parameters required for motor control.
+- Data stored in this component remains intact even when the controller is powered off.
 
-### 5.3 ROTOR ENCODER
-### 5.4 OUTPUT ENCODER
-### 5.5 RS485 COMMUNICATION
-### 5.6 DC-DC CONVERTER
+### 5.3 DC-DC CONVERTER
+<a href="https://www.diodes.com/datasheet/download/AP64351.pdf" target="_blank">
+<img width="766" height="327" alt="image" src="https://github.com/user-attachments/assets/4d1a92dd-7658-4051-aaba-001d5eccb50f" />
+</a> <br>
+Click the image to go to the Buck Switching Regulator datasheet page.
+
+- This circuit functions to step down an input voltage of 24V DC to 12V.
+
+※ There are two main reasons for stepping the voltage down to 12V:
+1. To reduce the voltage-conversion load on the LDO (Low-Dropout Regulator) circuit.
+2. To provide a 12V supply required for the motor driver.
+
+- The desired output voltage can be adjusted via a feedback pin. Specifically, the output voltage can be set to the target level by adjusting the values ​​of two resistors connected in series within the feedback circuit.
+
 ### 5.7 REGULATOR 3.3V, 5V
 ### 5.8 3-PHASE INVERTER
 ### 5.9 CURRENT SENSING
