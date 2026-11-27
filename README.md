@@ -1,6 +1,6 @@
 <img width="2252" height="1833" alt="Image" src="https://github.com/user-attachments/assets/742f8af0-085f-4f3b-8b7b-b464cdb11802" />
 
-# QDD-FOC-Field-Oriented-Control-Controller
+# QDD-ACTUATOR_&_FOC-Controller_Field-Oriented-Control
 
 Open-source FOC motor controller designed for
 a quasi-direct-drive (QDD) actuator.
