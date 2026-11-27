@@ -176,9 +176,33 @@ Click the image to go to the Buck Switching Regulator datasheet page.
 
 - The desired output voltage can be adjusted via a feedback pin. Specifically, the output voltage can be set to the target level by adjusting the values ​​of two resistors connected in series within the feedback circuit.
 
-### 5.7 REGULATOR 3.3V, 5V
-### 5.8 3-PHASE INVERTER
-### 5.9 CURRENT SENSING
+### 5.4 REGULATOR 3.3V, 5V
+<img width="605" height="691" alt="image" src="https://github.com/user-attachments/assets/585c5c9f-047d-4d23-b4fe-c1a0a2ee540e" />
+
+- An LDO circuit is used to generate the power supply for the MCU and ICs.
+- The reason for using an LDO circuit is that a buck converter alone cannot completely eliminate voltage ripple; therefore, an LDO is employed to provide a stable DC voltage.
+
+### 5.5 3-PHASE INVERTER
+<a href="https://toshiba.semicon-storage.com/info/TPN19008QM_datasheet_en_20250916.pdf?did=68568&prodName=TPN19008QM" target="_blank">
+<img width="857" height="491" alt="image" src="https://github.com/user-attachments/assets/80012f06-ad95-4b80-8203-1c4f45105ea3" />
+</a> <br>
+Click the image to go to the MOSFET datasheet page.
+
+**<br>- This is the core circuit used to drive a QDD (Quasi-Direct Drive) actuator.**
+<br>- It functions by taking a DC voltage input and converting it into a three-phase AC voltage.
+<br>- Since PMSM/BLDC motors lack brushes, they require electronic commutation. This necessitates an AC voltage, as the electrical signals must be periodically adjusted in synchronization with the motor's rotation.
+<br>- The circuit is based on a CMOS-style architecture, featuring N-channel MOSFETs arranged in a series (stacked) configuration.
+<br>- An MCU provides signals to switch each phase between VCC and GND, while output regulation is achieved through PWM (Pulse Width Modulation) control.
+
+※ If both MOSFETs in a pair were to turn on simultaneously, a "shoot-through" (short circuit) would occur. To prevent this, "dead-time" logic and interlock circuitry are implemented to ensure that both MOSFETs can never be active at the same time.
+
+### 5.6 CURRENT SENSING
+<img width="744" height="742" alt="image" src="https://github.com/user-attachments/assets/95b28acc-4b4f-4052-a19e-679536e0de17" />
+
+- In CMOS circuits, current sensing can be performed when the low-side MOSFET is turned on.
+- To achieve this, the control system triggers an interrupt when the low-side PWM signal is active, allowing the current data to be read.
+- The principle behind this current sensing involves using an ADC to measure the voltage drop across a shunt resistor. 
+- The current value can then be calculated by dividing this voltage by the resistance of the shunt resistor.
 
 ## 6. Firmware
 
