@@ -145,8 +145,10 @@ Clicking the image will take you to the Rozum Robotics source page. <br>
 **- 3D_MODEL**
 <br><img width="425" height="326" alt="KakaoTalk_20261128_000621950_02" src="https://github.com/user-attachments/assets/f98bdc8f-cb30-4636-8a32-c582cb41824c" />
 <br><img width="530" height="384" alt="KakaoTalk_20261128_000621950_03" src="https://github.com/user-attachments/assets/b121952d-36bd-4520-bb18-436192ccdae5" />
+
 <br>**- Artwork**
 <br><img width="536" height="612" alt="image" src="https://github.com/user-attachments/assets/690d5890-9f89-43bd-af75-63dfe2921e99" />
+
 <br>**- preview**
 <br><img width="512" height="565" alt="KakaoTalk_20261128_000621950" src="https://github.com/user-attachments/assets/db9d11af-588e-4e3f-b41c-4ae67ed237fb" />
 <br><img width="449" height="500" alt="KakaoTalk_20261128_000621950_01" src="https://github.com/user-attachments/assets/b8ebfae2-d8c7-469b-8d45-44d741dae0c7" />
@@ -222,11 +224,11 @@ Click the image to go to the OP-AMP datasheet page.
 - Furthermore, because the measured voltage is an alternating current (AC) signal, a 1.65V direct current (DC) bias voltage is applied to the op-amp, allowing for the measurement of the waveform even in its negative region.
 - This circuit employs a negative feedback configuration to achieve linear amplification.
 
-## 6. Firmware
+## 6. Operational Demonstration
 
 ### 6.1 Inverter drive test using open-loop control
 **<br>- open-loop driving test**
-<br><img width="363" height="210" alt="image" src="https://github.com/user-attachments/assets/ab185477-02c0-4f2b-857f-2393b00e2597" />
+<br><img width="726" height="420" alt="image" src="https://github.com/user-attachments/assets/ab185477-02c0-4f2b-857f-2393b00e2597" />
 <br>[Demo Video 1](https://www.instagram.com/reel/DcEIivGPptX/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
 
 
