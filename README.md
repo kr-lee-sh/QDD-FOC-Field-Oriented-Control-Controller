@@ -228,16 +228,16 @@ Click the image to go to the OP-AMP datasheet page.
 ## 6. Operational Demonstration
 
 ### 6.1 Inverter drive Test
-**<br>- open-loop driving test**
+**<br>- Open-loop driving test**
 <br><img width="726" height="420" alt="image" src="https://github.com/user-attachments/assets/ab185477-02c0-4f2b-857f-2393b00e2597" />
 <br>[Demo Video](https://www.instagram.com/reel/DcEIivGPptX/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
 
 ### 6.2 Comprehensive Test
-**<br>- driving test1**
+**<br>- Driving test1**
 <br><img width="468" height="524" alt="image" src="https://github.com/user-attachments/assets/b842169d-1612-4cc7-a264-ec3673d45f6d" />
 <br>https://github.com/user-attachments/assets/65b8b13d-70f6-4089-b2fc-47d6ebc0f29c
 
-**<br>- driving test2**
+**<br>- Driving test2**
 <br><img width="450" height="480" alt="image" src="https://github.com/user-attachments/assets/b258b995-b6ea-4113-ac48-edab106f3e04" />
 <br>[Demo Video](https://www.instagram.com/reel/DbaSwAFv1PV/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
 
