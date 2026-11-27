@@ -225,7 +225,10 @@ Click the image to go to the OP-AMP datasheet page.
 ## 6. Firmware
 
 ### 6.1 Inverter drive test using open-loop control
-### 6.2 Rotor encoder sensing test
+**<br>- open-loop driving test**
+<br><img width="363" height="210" alt="image" src="https://github.com/user-attachments/assets/ab185477-02c0-4f2b-857f-2393b00e2597" />
+<br>[Demo Video 1](https://www.instagram.com/reel/DcEIivGPptX/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
+
 
 ## 7. License
 
