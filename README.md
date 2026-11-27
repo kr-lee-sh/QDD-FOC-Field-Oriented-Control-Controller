@@ -226,3 +226,13 @@ Click the image to go to the OP-AMP datasheet page.
   [2] https://rozum.com/encoders-in-rdrive-servos/
 
   [3] https://arxiv.org/html/2410.16591v2?utm_source=gemini#bib.bib27
+
+  [4] https://www.vishay.com/docs/29056/ntcs0603e3t.pdf
+
+  [5] https://ww1.microchip.com/downloads/en/DeviceDoc/25AA256-25LC256-256K-SPI-Bus-Serial-EEPROM-20001822H.pdf
+
+  [6] https://www.diodes.com/datasheet/download/AP64351.pdf
+
+  [7] https://toshiba.semicon-storage.com/info/TPN19008QM_datasheet_en_20250916.pdf?did=68568&prodName=TPN19008QM
+
+  [8] https://www.ti.com/lit/ds/symlink/tlv9004.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1795791335945&ref_url=https%253A%252F%252Fwww.devicemart.co.kr%252F
